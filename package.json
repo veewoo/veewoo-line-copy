@@ -1,0 +1,35 @@
+{
+  "name": "veewoo-line-copy",
+  "displayName": "Veewoo Line Copy",
+  "description": "Copy a workspace-relative file path and line range to the clipboard.",
+  "version": "0.0.1",
+  "publisher": "veewoo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/veewoo/veewoo-line-copy.git"
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copyFileLine.copy",
+        "title": "Copy File:Line"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "copyFileLine.copy",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c",
+        "when": "editorTextFocus"
+      }
+    ]
+  }
+}
