@@ -5,6 +5,11 @@
   "version": "0.0.1",
   "publisher": "veewoo",
   "license": "MIT",
+  "files": [
+    "extension.js",
+    "README.md",
+    "LICENSE"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/veewoo/veewoo-line-copy.git"
